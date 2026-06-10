@@ -1,0 +1,29 @@
+/* Importar Bootstrap y sus iconos */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+/* Estilos base para el estudio de diseño */
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  overflow: hidden; /* Evita scrolls globales, los paneles tendrán su propio scroll */
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Scrollbars sutiles para los paneles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ced4da;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #adb5bd;
+}
